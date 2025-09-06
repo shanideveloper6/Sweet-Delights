@@ -1,0 +1,888 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    transition: all 0.5s ease;
+}
+header{
+    width: 100%;
+    height: 20vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.top{
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    background: linear-gradient(120deg, rgb(197, 147, 20), rgb(149, 109, 9));
+}
+.top > .icon{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    font-size: 1.3rem;
+    font-weight: 900;
+    color: black;
+    cursor: pointer;
+}
+.top > .icon > i:hover{
+    color: white;
+    transform: scale(1.3);
+}
+.top > .logo{
+    font-size: 1.3rem;
+    font-family:'Pacifico', "cursive";
+    text-shadow: 0 0 10px white ;
+    cursor: pointer;
+}
+.top > .logo:hover{
+    color: white;
+    transform: scale(1.1);
+    text-shadow: 0 0 10px black ;
+}
+.top > .btn > button{
+    width: 25vh;
+    height: 5vh;
+    border-radius: 12px; 
+    border: solid 2px black;
+    font-size: 1.05rem;
+    font-weight: bold;
+    background-color: transparent;
+    padding: 3.5px;
+    box-shadow: 0 0 10px white;
+    font-family: 'Roboto', sans-serif;
+}
+.top  > .btn > button:hover{
+    border: solid 2px white;
+    box-shadow: 0 0 10px black;
+}
+nav{
+    width: 100%;
+    height: 10vh;
+    background: linear-gradient(120deg, rgb(34, 34, 34), rgb(83, 83, 83));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+nav > ul{
+    display: flex;
+    list-style-type: none;
+    align-items: center;
+    justify-content: center;
+    gap: 20vh;
+    font-size: 1.3rem;
+    height: 100%;
+    width: 100vh;
+    cursor: pointer;
+}
+nav > ul > li{
+    background-color:whitesmoke;
+    height: 100%;
+    width: 15vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+nav >ul > li:hover{
+    background: linear-gradient(120deg, rgb(149, 109, 9));
+}
+nav> ul> li::selection{
+    background: linear-gradient(120deg, rgb(149, 109, 9));
+}
+nav > ul > li >a{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    font-family: 'Roboto', sans-serif;
+    font-size: 1.5rem;
+}
+.overlay{
+    width: 100%;
+    height: 80vh;
+    position: absolute;
+    top: 20vh;
+    left: 0;
+    background: linear-gradient(120deg, rgba(34, 34, 34, 0.5), rgba(83, 83, 83, 0.5));
+}
+.hero{
+    background-image: url(https://i.pinimg.com/originals/33/55/f6/3355f60c62ac7448aa438706885d864b.jpg);
+    background-attachment: fixed;
+    width: 100%;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+.hero > .con{
+    z-index: 999;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5vh;
+}
+.hero > .con > h1{
+    font-size: 5rem;
+    font-family: 'Great Vibes', cursive;
+    font-weight: bolder;
+    font-style: italic;
+    text-shadow: 0 0 12px black;
+}
+.hero > .con  > p{
+    text-align: center;
+    font-size: 1.3rem;
+    line-height: 3vh;
+    font-family: 'Roboto', sans-serif;
+    text-shadow: 0 0 10px black;
+}
+.hero  > .con > button{
+    width: 20vh;
+    height: 5vh;
+    border-radius: 12px;
+    border: none;
+    font-size: 1.5rem;
+    font-family: 'Great Vibes', cursive;
+    font-weight: bold;
+    background: linear-gradient(120deg, rgb(34, 34, 34), rgb(83, 83, 83));
+    cursor: pointer;
+}
+.hero > .con > button:hover{
+    background: linear-gradient(120deg, rgb(197, 147, 20), rgb(149, 109, 9));
+}
+.hero > .con > button > a{
+    color: whitesmoke;
+    text-decoration: none;
+}
+#abt{
+    width: 100%;
+    height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    background: linear-gradient(120deg, rgb(197, 147, 20), rgb(149, 109, 9));
+}
+#abt > .img {
+    width: 25%;
+    height: 50vh;
+}
+#abt > .img > img{
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    box-shadow: 0 0 20px black;
+}
+#abt > .con{
+    width: 30%;
+    height: 50vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5vh;
+}
+#abt > .con > h1{
+    font-family:'Pacifico', "cursive";
+    font-family: 5rem;
+    font-weight: bold;
+    text-shadow: 0 0 10px whitesmoke;
+}
+#abt > .con > p{
+    font-size: 1.2rem;
+    text-align: justify;
+    font-family: 'Roboto', sans-serif;
+    font-weight: bold;
+    line-height: 2.5vh;
+}
+#abt > .con > button{
+    width: 20vh;
+    height: 5vh;
+    border-radius: 12px;
+    border: none;
+    font-size: 1.5rem;
+    font-family: 'Great Vibes', cursive;
+    font-weight: bold;
+    background: linear-gradient(120deg, rgb(34, 34, 34), rgb(83, 83, 83));
+    cursor: pointer;
+}
+#abt > .con > button:hover{
+    background: linear-gradient(120deg, rgb(196, 196, 196), rgb(255, 255, 255));
+}
+#abt > .con > button > a{
+    color: rgb(197, 147, 20);
+    text-decoration: none;
+}
+.menu-list{
+    width: 100%;
+    height: 50vh;
+    background: linear-gradient(120deg, rgb(34, 34, 34), rgb(83, 83, 83));
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;   
+}
+.menu-list > .card{
+    width: 20%;
+    height: 90%;
+    margin-top: 10px;
+    background: linear-gradient(120deg, rgb(197, 147, 20), rgb(149, 109, 9));
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+    position: relative;
+}
+.menu-list> .card:hover{
+    transform: scale(1.1);
+}
+.menu-list> .card > img{
+    width: 100%;
+    height: 70%;
+    border-radius: 12px 12px 0 0 ;
+}
+.menu-list > .card > h1{
+    text-align: center;
+    text-shadow: 0 0 10px white;
+    font-family:'Pacifico', "cursive";
+}
+.menu-list> .card > p{
+    text-align: center;
+    font-weight: bold;
+    font-family: 'Roboto', sans-serif;
+    margin-bottom: 5px;
+}
+.menu-list> .card> button{
+    width: 15vh;
+    height: 4vh;
+    background: linear-gradient(120deg, rgb(34, 34, 34), rgb(83, 83, 83));
+    border: 2px solid whitesmoke;
+    border-radius: 12px;
+    cursor: pointer;
+    position: absolute;
+    top: 15vh;
+    left: 12vh;
+    display: none;
+}
+.menu-list> .card > button:hover{
+    transform: scale(1.1);
+}
+.menu-list> .card > button>a{
+    color: white;
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-weight: bold;
+    font-family: 'Roboto', sans-serif;
+}
+.menu-list> .card:hover > button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.menu-ist{
+    width: 100%;
+    height: 50vh;
+    background: linear-gradient(120deg, rgb(34, 34, 34), rgb(83, 83, 83));
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;   
+}
+.menu-ist > .card{
+    width: 20%;
+    height: 90%;
+    background: linear-gradient(120deg, rgb(197, 147, 20), rgb(149, 109, 9));
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+    position: relative;
+    margin-top: 20px;
+}
+.menu-ist> .card:hover{
+    transform: scale(1.1);
+}
+.menu-ist> .card > img{
+    width: 100%;
+    height: 70%;
+    border-radius: 12px 12px 0 0 ;
+}
+.menu-ist > .card > h1{
+    text-align: center;
+    text-shadow: 0 0 10px white;
+    font-family:'Pacifico', "cursive";
+}
+.menu-ist> .card > p{
+    text-align: center;
+    font-weight: bold;
+    font-family: 'Roboto', sans-serif;
+    margin-bottom: 5px;
+}
+.menu-ist> .card> button{
+    width: 15vh;
+    height: 4vh;
+    background: linear-gradient(120deg, rgb(34, 34, 34), rgb(83, 83, 83));
+    border: 2px solid whitesmoke;
+    border-radius: 12px;
+    cursor: pointer;
+    position: absolute;
+    top: 15vh;
+    left: 12vh;
+    display: none;
+}
+.menu-ist> .card > button:hover{
+    transform: scale(1.1);
+}
+.menu-ist> .card > button>a{
+    color: white;
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-weight: bold;
+    font-family: 'Roboto', sans-serif;
+}
+.menu-ist> .card:hover > button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.menu-ist{
+    background: linear-gradient(-120deg, rgb(83, 83, 83) ,rgb(34, 34, 34));
+}
+footer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 5vh;
+    background-color: black;
+    color: whitesmoke;
+    font-size: 1.2rem;
+    font-family: 'Roboto', sans-serif;
+    font-weight: bold;
+    word-spacing: 5px;
+}
+.form{
+    background-image: url(https://wallpapers.com/images/hd/shot-of-bakery-bread-x4bgj6adcoqjiohh.jpg);
+    background-attachment: fixed;
+    object-fit: cover;
+    width: 100%;
+    height: 75vh;
+}
+.form > .overlay{
+    width: 100%;
+    height: 75vh;
+    position: absolute;
+    top: 20vh;
+    left: 0;
+    background: linear-gradient(120deg, rgba(34, 34, 34, 0.6), rgba(83, 83, 83, 0.6));
+}
+.for{
+    width: 50%;
+    height: 50vh;
+    position: absolute;
+    top: 30vh;
+    left: 50vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.for > .all{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3vh;
+}
+.for > .all > h1{
+    font-family:'Pacifico', "cursive";
+    font-size: 4rem;
+    color: white;
+    text-shadow: 0 0 10px black;
+}
+.for > .all > input,textarea{
+    width: 35vh;
+    height: 5vh;
+    border-radius: 12px;
+    border: none;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Roboto', sans-serif;
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+.for > .all > input:hover,textarea:hover{
+    border: 2px solid rgb(149, 109, 9);
+    transform: scale(1.05);
+}
+.for > .all > button{
+    width: 25vh;
+    height: 4vh;
+    border-radius: 12px;
+    border: white;
+    background: linear-gradient(-120deg, rgb(83, 83, 83) ,rgb(34, 34, 34));
+    color: white;
+    font-weight: bold;
+    font-size: 1.2rem;   
+}
+.for > .all > button:hover{
+    background: linear-gradient(120deg, rgb(197, 147, 20), rgb(149, 109, 9));
+    color: black;
+    transform: scale(1.1);
+}
+@media screen and (max-width: 768px) {
+    *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    transition: all 0.5s ease;
+}
+header{
+    width: 100%;
+    height: 20vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.top{
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    justify-content: center ;
+    background: linear-gradient(120deg, rgb(197, 147, 20), rgb(149, 109, 9));
+}
+.top > .icon{
+    display: none;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    font-size: 1.3rem;
+    font-weight: 900;
+    color: black;
+    cursor: pointer;
+}
+.top > .icon > i:hover{
+    color: white;
+    transform: scale(1.3);
+}
+.top > .logo{
+    font-size: 1.3rem;
+    font-family:'Pacifico', "cursive";
+    text-shadow: 0 0 10px white ;
+    cursor: pointer;
+}
+.top > .logo:hover{
+    color: white;
+    transform: scale(1.1);
+    text-shadow: 0 0 10px black ;
+}
+.top > .btn > button{
+    width: 25vh;
+    height: 5vh;
+    border-radius: 12px; 
+    border: solid 2px black;
+    font-size: 1.05rem;
+    font-weight: bold;
+    background-color: transparent;
+    padding: 3.5px;
+    box-shadow: 0 0 10px white;
+    font-family: 'Roboto', sans-serif;
+    display: none;
+}
+.top  > .btn > button:hover{
+    border: solid 2px white;
+    box-shadow: 0 0 10px black;
+}
+nav{
+    width: 100%;
+    height: 10vh;
+    background: linear-gradient(120deg, rgb(34, 34, 34), rgb(83, 83, 83));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+nav > ul{
+    display: flex;
+    list-style-type: none;
+    align-items: center;
+    justify-content: center;
+    gap: 3vh;
+    font-size: 1.1rem;
+    height: 100%;
+    width: 100vh;
+    cursor: pointer;
+}
+nav > ul > li{
+    background-color:whitesmoke;
+    height: 100%;
+    width: 12vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+nav >ul > li:hover{
+    background: linear-gradient(120deg, rgb(149, 109, 9));
+}
+nav> ul> li::selection{
+    background: linear-gradient(120deg, rgb(149, 109, 9));
+}
+nav > ul > li >a{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    font-family: 'Roboto', sans-serif;
+    font-size: 1.2rem;
+}
+.overlay{
+    width: 100%;
+    height: 80vh;
+    position: absolute;
+    top: 20vh;
+    left: 0;
+    background: linear-gradient(120deg, rgba(34, 34, 34, 0.5), rgba(83, 83, 83, 0.5));
+}
+.hero{
+    background-image: url(https://i.pinimg.com/originals/33/55/f6/3355f60c62ac7448aa438706885d864b.jpg);
+    background-attachment: fixed;
+    width: 100%;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+.hero > .con{
+    width: 80%;
+    z-index: 999;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3vh;
+}
+.hero > .con > h1{
+    font-size: 2rem;
+    font-family: 'Great Vibes', cursive;
+    margin: 20px;
+    font-weight: bolder;
+    font-style: italic;
+    text-shadow: 0 0 12px black;
+}
+.hero > .con  > p{
+    text-align: justify;
+    font-size: 1rem;
+    line-height: 2.5vh;
+    font-family: 'Roboto', sans-serif;
+    text-shadow: 0 0 10px black;
+}
+.hero  > .con > button{
+    width: 20vh;
+    height: 5vh;
+    border-radius: 12px;
+    border: none;
+    font-size: 1.5rem;
+    font-family: 'Great Vibes', cursive;
+    font-weight: bold;
+    background: linear-gradient(120deg, rgb(34, 34, 34), rgb(83, 83, 83));
+    cursor: pointer;
+}
+.hero > .con > button:hover{
+    background: linear-gradient(120deg, rgb(197, 147, 20), rgb(149, 109, 9));
+}
+.hero > .con > button > a{
+    color: whitesmoke;
+    text-decoration: none;
+}
+#abt{
+    width: 100%;
+    height: 60vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    background: linear-gradient(120deg, rgb(197, 147, 20), rgb(149, 109, 9));
+}
+#abt > .img {
+    width: 60%;
+    margin-top: 20px;
+    height: 50vh;
+}
+#abt > .img > img{
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    box-shadow: 0 0 20px black;
+}
+#abt > .con{
+    width: 30%;
+    height: 50vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5vh;
+}
+#abt > .con > h1{
+    font-family:'Pacifico', "cursive";
+    font-size: 1.5rem;
+    display: none;
+    font-weight: bold;
+    text-shadow: 0 0 10px whitesmoke;
+}
+#abt > .con > p{
+    font-size: 1.2rem;
+    display: none;
+    text-align: justify;
+    font-family: 'Roboto', sans-serif;
+    font-weight: bold;
+    line-height: 2.5vh;
+}
+#abt > .con > button{
+    width: 20vh;
+    height: 5vh;
+    border-radius: 12px;
+    border: none;
+    font-size: 1.5rem;
+    font-family: 'Great Vibes', cursive;
+    font-weight: bold;
+    background: linear-gradient(120deg, rgb(34, 34, 34), rgb(83, 83, 83));
+    cursor: pointer;
+}
+#abt > .con > button:hover{
+    background: linear-gradient(120deg, rgb(196, 196, 196), rgb(255, 255, 255));
+}
+#abt > .con > button > a{
+    color: rgb(197, 147, 20);
+    text-decoration: none;
+}
+.menu-list{
+    width: 100%;
+    height: auto;
+    background: linear-gradient(-120deg, rgb(83, 83, 83), rgb(34, 34, 34));
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;  
+    padding: 20px; 
+}
+.menu-list > .card{
+    width: 70%;
+    height: 90%;
+    margin-top: 10px;
+    background: linear-gradient(120deg, rgb(197, 147, 20), rgb(149, 109, 9));
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+    position: relative;
+    margin-bottom: 30px;
+}
+.menu-list> .card:hover{
+    transform: scale(1.1);
+}
+.menu-list> .card > img{
+    width: 100%;
+    height: 70%;
+    border-radius: 12px 12px 0 0 ;
+}
+.menu-list > .card > h1{
+    text-align: center;
+    text-shadow: 0 0 10px white;
+    font-family:'Pacifico', "cursive";
+}
+.menu-list> .card > p{
+    text-align: center;
+    font-weight: bold;
+    font-family: 'Roboto', sans-serif;
+    margin-bottom: 5px;
+}
+.menu-list> .card> button{
+    width: 15vh;
+    height: 4vh;
+    background: linear-gradient(120deg, rgb(34, 34, 34), rgb(83, 83, 83));
+    border: 2px solid whitesmoke;
+    border-radius: 12px;
+    cursor: pointer;
+    position: absolute;
+    top: 10vh;
+    left: 8vh;
+    display: none;
+}
+.menu-list> .card > button:hover{
+    transform: scale(1.1);
+}
+.menu-list> .card > button>a{
+    color: white;
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: bold;
+    font-family: 'Roboto', sans-serif;
+}
+.menu-list> .card:hover > button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.menu-ist{
+    width: 100%;
+    height: auto;
+    background: linear-gradient(120deg, rgb(34, 34, 34), rgb(83, 83, 83));
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;  
+    padding: 20px; 
+}
+.menu-ist > .card{
+    width: 70%;
+    height: 90%;
+    margin-top: 10px;
+    background: linear-gradient(120deg, rgb(197, 147, 20), rgb(149, 109, 9));
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+    position: relative;
+    margin-bottom: 30px;
+}
+.menu-ist> .card:hover{
+    transform: scale(1.1);
+}
+.menu-ist> .card > img{
+    width: 100%;
+    height: 70%;
+    border-radius: 12px 12px 0 0 ;
+}
+.menu-ist > .card > h1{
+    text-align: center;
+    text-shadow: 0 0 10px white;
+    font-family:'Pacifico', "cursive";
+}
+.menu-ist> .card > p{
+    text-align: center;
+    font-weight: bold;
+    font-family: 'Roboto', sans-serif;
+    margin-bottom: 5px;
+}
+.menu-ist> .card> button{
+    width: 15vh;
+    height: 4vh;
+    background: linear-gradient(120deg, rgb(34, 34, 34), rgb(83, 83, 83));
+    border: 2px solid whitesmoke;
+    border-radius: 12px;
+    cursor: pointer;
+    position: absolute;
+    top: 10vh;
+    left: 8vh;
+    display: none;
+}
+.menu-ist> .card > button:hover{
+    transform: scale(1.1);
+}
+.menu-ist> .card > button>a{
+    color: white;
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: bold;
+    font-family: 'Roboto', sans-serif;
+}
+.menu-ist> .card:hover > button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+footer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 5vh;
+    background-color: black;
+    color: whitesmoke;
+    font-size: 1.1rem;
+    font-family: 'Roboto', sans-serif;
+    font-weight: bold;
+    word-spacing: 5px;
+}
+.form{
+    background-image: url(https://wallpapers.com/images/hd/shot-of-bakery-bread-x4bgj6adcoqjiohh.jpg);
+    background-attachment: fixed;
+    object-fit: cover;
+    width: 100%;
+    height: 75vh;
+}
+.form > .overlay{
+    width: 100%;
+    height: 75vh;
+    position: absolute;
+    top: 20vh;
+    left: 0;
+    background: linear-gradient(120deg, rgba(34, 34, 34, 0.6), rgba(83, 83, 83, 0.6));
+}
+.for{
+    width: 50%;
+    height: 30vh;
+    position: absolute;
+    top: 40vh;
+    left: 15vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.for > .all{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2vh;
+}
+.for > .all > h1{
+    font-family:'Pacifico', "cursive";
+    font-size: 2.5rem;
+    color: white;
+    text-shadow: 0 0 10px black;
+}
+.for > .all > input,textarea{
+    width: 30vh;
+    height: 5vh;
+    border-radius: 12px;
+    border: none;
+    padding: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Roboto', sans-serif;
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+.for > .all > input:hover,textarea:hover{
+    border: 2px solid rgb(149, 109, 9);
+    transform: scale(1.05);
+}
+.for > .all > button{
+    width: 20vh;
+    height: 4vh;
+    border-radius: 12px;
+    border: white;
+    background: linear-gradient(-120deg, rgb(83, 83, 83) ,rgb(34, 34, 34));
+    color: white;
+    font-weight: bold;
+    font-size: 1.1rem;   
+}
+.for > .all > button:hover{
+    background: linear-gradient(120deg, rgb(197, 147, 20), rgb(149, 109, 9));
+    color: black;
+    transform: scale(1.1);
+}
+}
